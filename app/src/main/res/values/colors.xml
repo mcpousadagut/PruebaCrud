@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- 🎨 Colores corporativos principales -->
+    <color name="color_primary">#283848</color>
+    <color name="color_secondary">#7AB1D4</color>
+    <color name="color_accent">#7AB1D4</color>
+    <color name="color_text">#495765</color>
+
+    <!-- 🔵 Variantes azul -->
+    <color name="color_blue_light">#6EC1E4</color>
+    <color name="color_blue_bright">#4CBEE3</color>
+    <color name="color_blue_indigo">#4054B2</color>
+
+    <!-- 🟢 Variantes verde -->
+    <color name="color_green_light">#61CE70</color>
+    <color name="color_green">#23A455</color>
+
+    <!-- ⚫ Neutros -->
+    <color name="color_dark">#343334</color>
+    <color name="color_dark_alt">#54595F</color>
+    <color name="color_gray">#7A7A7A</color>
+    <color name="color_black">#000000</color>
+    <color name="color_white">#FFFFFF</color>
+
+</resources>
